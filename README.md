@@ -21,11 +21,14 @@
 
 ## 🚀 About Me
 
-I'm a **former mortgage operations leader turned full-stack developer**, passionate about building applications that solve real problems and create meaningful impact. With **10+ years in business operations** and **2 years of technical execution**, I bridge the gap between strategic vision and technical implementation.
+Before software, I spent 9 years as a mortgage underwriter at Bank of America and other institutions. I bring deep domain knowledge in:
 
-**🎯 My Focus:** Full-stack development, healthcare technology, and creating engaging user experiences that make a difference.
+- **Credit Risk Assessment** – $50M+ loans evaluated, <2% default rate
+- **Loan Products** – Conventional, Non-Conventional, DSCR, HELOC, TPO
+- **Regulatory Compliance** – Fannie Mae/Freddie Mac guidelines, Dodd-Frank, TRID
+- **Financial Analysis** – Income verification, collateral valuation, risk scoring
 
-**💡 Recent Achievement:** Successfully deployed my first full-stack application to production in just 2 weeks, demonstrating rapid learning and execution capabilities.
+This domain expertise uniquely positions me to build fintech solutions that lenders actually need.
 
 > 🌐 **Explore my work:** [My Portfolio](https://portfolio-app-sigma-swart-49.vercel.app/)
 
