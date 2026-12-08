@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Deven Patel</h1>
-<h3 align="center">Full-Stack Developer | Career Transformer | Seattle, WA</h3>
+<h3 align="center">Full-Stack Developer | Career Transformer | Orlando, FL</h3>
 
 <p align="center">
   <a href="https://portfolio-app-sigma-swart-49.vercel.app/" target="_blank">
